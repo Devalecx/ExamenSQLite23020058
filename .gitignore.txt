@@ -1,0 +1,31 @@
+﻿## Ignorar carpetas de compilación (Pesadas e inútiles en Git)
+[Bb]in/
+[Oo]bj/
+
+## Ignorar configuraciones de usuario de Visual Studio (Personales)
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+
+## Ignorar archivos temporales y de sistema
+.DS_Store
+Thumbs.db
+*.log
+
+## Ignorar carpetas de salida de pruebas (si las tienes)
+TestResults/
+
+## Ignorar archivos específicos de Mac (si alguien usa Mac en el equipo)
+.mac/
+*.dSYM
+
+## Ignorar archivos de ReSharper (si usas esa extensión)
+_ReSharper*/
+*.ReSharper
+
+## Ignorar paquetes NuGet descargados localmente (se restauran solos)
+*.nupkg
+**/packages/*
+!**/packages/build/
